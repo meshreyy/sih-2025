@@ -9,8 +9,8 @@ import { useNavigate } from "react-router-dom";
 import SplashScreen from "./components/SplashScreen";
 import LanguageSelection from "./components/LanguageSelection";
 import ClassSelection from "./components/ClassSelection";
-import TeacherAuth from "./pages/TeacherAuth";
-import StudentAuth from "./pages/StudentAuth";
+import TeacherAuth from "./components/TeacherLogin";
+import StudentAuth from "./components/StudentLogin";
 import TeacherDashboard from "./components/TeacherDashboard";
 import StudentDashboard from "./components/StudentDashboard";
 
